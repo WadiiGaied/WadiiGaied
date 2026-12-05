@@ -23,43 +23,42 @@
 
 ---
 
-## 🎯 What I Do
+## 💻 Programming Languages
 
-| Domain | Description |
-|:--|:--|
-| 🤖 **Robotics** | Design and control of robotic systems: sensors, actuators and control. |
-| 🔌 **PCB Design** | Schematic capture and PCB layout for embedded and electronic projects. |
-| 🧠 **Embedded Systems** | Firmware development on STM32 and Arduino boards. |
-| 🌐 **Industrial Networks** | Communication protocols such as CAN Bus, serial (UART/TTL) and WiFi. |
-| ☁️ **IoT & Cloud** | Data acquisition, transmission and analysis with ThingSpeak. |
-| 🖥️ **HMI Development** | Graphical interfaces for monitoring and control with Qt. |
+<p align="left">
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB"/>
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino"/>
+</p>
+
+---
+
+## 🌐 Communication Protocols
+
+<p align="left">
+  <img src="https://img.shields.io/badge/I2C-0A66C2?style=for-the-badge" alt="I2C"/>
+  <img src="https://img.shields.io/badge/SPI-6A1B9A?style=for-the-badge" alt="SPI"/>
+  <img src="https://img.shields.io/badge/UART-E34F26?style=for-the-badge" alt="UART"/>
+  <img src="https://img.shields.io/badge/CAN%20Bus-2EA44F?style=for-the-badge" alt="CAN Bus"/>
+</p>
+
+---
+
+## 🔌 PCB Design
+
+<p align="left">
+  <img src="https://img.shields.io/badge/PCB%20Design-2EA44F?style=for-the-badge" alt="PCB Design"/>
+  <img src="https://img.shields.io/badge/Schematic%20Capture-0A66C2?style=for-the-badge" alt="Schematic Capture"/>
+  <img src="https://img.shields.io/badge/PCB%20Layout-E34F26?style=for-the-badge" alt="PCB Layout"/>
+</p>
 
 ---
 
 ## Languages & Frameworks
 
 <p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.qt.io/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" alt="qt" width="40" height="40"/> </a> </p>
-
----
-
-## 🛠️ Hardware & Tools
-
-![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![CAN Bus](https://img.shields.io/badge/CAN%20Bus-0A66C2?style=flat-square)
-![ESP8266](https://img.shields.io/badge/ESP8266-E7352C?style=flat-square)
-![ThingSpeak](https://img.shields.io/badge/ThingSpeak-F5A623?style=flat-square)
-![PCB Design](https://img.shields.io/badge/PCB%20Design-2EA44F?style=flat-square)
-![Robotics](https://img.shields.io/badge/Robotics-E34F26?style=flat-square)
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=WadiiGaied&show_icons=true&theme=tokyonight" alt="GitHub stats" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WadiiGaied&layout=compact&theme=tokyonight" alt="Top languages" height="160"/>
-</p>
 
 ---
 
