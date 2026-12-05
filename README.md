@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Wadii Gaied</h1>
 
 <p align="center">
-  <b>Bachelor's Degree (Licence) in Automatic Electronics and Electrical Engineering</b><br>
+  <b>Bachelor's Degree in Automatic Electronics and Electrical Engineering</b><br>
   specializing in <b>automated systems</b> and <b>industrial networks</b>
 </p>
 
