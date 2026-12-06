@@ -24,7 +24,7 @@
 <h3 align="left">👩‍💻 About Me</h3>
 
 <p align="left">
-Bachelor's Degree (Licence) in <b>Automatic Electronics and Electrical Engineering</b>, specializing in <b>automated systems</b> and <b>industrial networks</b>.<br><br>
+Bachelor's Degree in <b>Automatic Electronics and Electrical Engineering</b>, specializing in <b>automated systems</b> and <b>industrial networks</b>.<br><br>
 - 🔭 I work on <b>embedded systems</b>, <b>PCB design</b> and <b>robotics</b><br>
 - 📚 I work with communication protocols: <b>I2C, SPI, UART, CAN</b><br>
 - ⚡ In my free time I [À compléter]
