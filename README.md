@@ -77,13 +77,3 @@ Bachelor's Degree (Licence) in <b>Automatic Electronics and Electrical Engineeri
 
 ###
 
-<h3 align="left">🔥 My Stats :</h3>
-
-###
-
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/WadiiGaied/WadiiGaied/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=WadiiGaied&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-</div>
-
-###
