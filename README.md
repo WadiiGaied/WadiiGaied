@@ -71,6 +71,7 @@ Bachelor's Degree (Licence) in <b>Automatic Electronics and Electrical Engineeri
   <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32"/>
   <img src="https://img.shields.io/badge/Embedded%20Systems-03234B?style=for-the-badge" alt="Embedded Systems"/>
   <img src="https://img.shields.io/badge/PCB%20Design-2EA44F?style=for-the-badge" alt="PCB Design"/>
+  <img src="https://img.shields.io/badge/EasyEDA-0B6FE0?style=for-the-badge" alt="EasyEDA"/>
   <img src="https://img.shields.io/badge/Robotics-E34F26?style=for-the-badge" alt="Robotics"/>
 </div>
 
@@ -78,6 +79,9 @@ Bachelor's Degree (Licence) in <b>Automatic Electronics and Electrical Engineeri
 
 <h3 align="left">🔥 My Stats :</h3>
 
+###
+
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=WadiiGaied&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WadiiGaied&layout=compact&theme=dracula&hide_border=false&border_radius=5" height="220" alt="most used languages"/>
+  <img src="https://streak-stats.demolab.com?user=WadiiGaied&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"/>
 </div>
