@@ -11,12 +11,6 @@
 
 ###
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=WadiiGaied.WadiiGaied&" alt="profile views"/>
-</div>
-
-###
-
 <h1 align="center">Hi 👋, I'm Wadii Gaied</h1>
 
 ###
@@ -24,7 +18,7 @@
 <h3 align="left">👩‍💻 About Me</h3>
 
 <p align="left">
-Bachelor's Degree in <b>Automatic Electronics and Electrical Engineering</b>, specializing in <b>automated systems</b> and <b>industrial networks</b>.<br><br>
+Bachelor's Degree (Licence) in <b>Automatic Electronics and Electrical Engineering</b>, specializing in <b>automated systems</b> and <b>industrial networks</b>.<br><br>
 - 🔭 I work on <b>embedded systems</b>, <b>PCB design</b> and <b>robotics</b><br>
 - 📚 I work with communication protocols: <b>I2C, SPI, UART, CAN</b><br>
 - ⚡ In my free time I [À compléter]
@@ -32,7 +26,9 @@ Bachelor's Degree in <b>Automatic Electronics and Electrical Engineering</b>, sp
 
 ###
 
-<h3 align="left">🛠 Languages and Tools</h3>
+<h3 data-importer="text" align="left">🛠 Language and tools</h3>
+
+###
 
 <div align="left">
   <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" height="40" alt="arduino logo"/>
@@ -60,3 +56,24 @@ Bachelor's Degree in <b>Automatic Electronics and Electrical Engineering</b>, sp
   <img src="https://img.shields.io/badge/I2C-0A66C2?style=for-the-badge" alt="I2C"/>
   <img src="https://img.shields.io/badge/SPI-6A1B9A?style=for-the-badge" alt="SPI"/>
   <img src="https://img.shields.io/badge/UART-E34F26?style=for-the-badge" alt="UART"/>
+  <img src="https://img.shields.io/badge/CAN%20Bus-2EA44F?style=for-the-badge" alt="CAN Bus"/>
+</div>
+
+###
+
+<h3 align="left">🔌 Embedded Systems, PCB Design & Robotics</h3>
+
+<div align="left">
+  <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32"/>
+  <img src="https://img.shields.io/badge/Embedded%20Systems-03234B?style=for-the-badge" alt="Embedded Systems"/>
+  <img src="https://img.shields.io/badge/PCB%20Design-2EA44F?style=for-the-badge" alt="PCB Design"/>
+  <img src="https://img.shields.io/badge/Robotics-E34F26?style=for-the-badge" alt="Robotics"/>
+</div>
+
+###
+
+<h3 align="left">🔥 My Stats :</h3>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=WadiiGaied&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"/>
+</div>
