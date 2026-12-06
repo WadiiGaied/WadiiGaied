@@ -1,8 +1,4 @@
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/0e311ca5-4241-48d9-928b-9fae8783e109" width="100%" alt="Wadii Gaied - Embedded Systems and PCB Design"/>
-</div>
 
-###
 
 <div align="center">
   <a href="https://www.linkedin.com/in/wadii-gaied-678b91278/"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"/></a>
