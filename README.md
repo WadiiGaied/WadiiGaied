@@ -1,65 +1,83 @@
+<div align="center">
+  <img src="banner.svg" width="100%" alt="Wadii Gaied - Embedded Systems and PCB Design"/>
+</div>
+
+###
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/wadii-gaied-678b91278/"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"/></a>
+  <a href="mailto:gaiedwadii@gmail.com"><img src="https://img.shields.io/static/v1?message=Email&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="email logo"/></a>
+</div>
+
+###
+
+<div align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=WadiiGaied.WadiiGaied&" alt="profile views"/>
+</div>
+
+###
+
 <h1 align="center">Hi 👋, I'm Wadii Gaied</h1>
 
-<p align="center">
-  <b>Bachelor's Degree in Automatic Electronics and Electrical Engineering</b><br>
-  specializing in <b>automated systems</b> and <b>industrial networks</b>
-</p>
+###
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Embedded%20Systems-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="Embedded Systems"/>
-  <img src="https://img.shields.io/badge/Robotics-E34F26?style=for-the-badge&logo=ros&logoColor=white" alt="Robotics"/>
-  <img src="https://img.shields.io/badge/PCB%20Design-2EA44F?style=for-the-badge" alt="PCB Design"/>
-  <img src="https://img.shields.io/badge/Industrial%20Networks-0A66C2?style=for-the-badge" alt="Industrial Networks"/>
-</p>
-
----
-
-## Contact Me 📫
+<h3 align="left">👩‍💻 About Me</h3>
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/wadii-gaied-678b91278/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:gaiedwadii@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+Bachelor's Degree (Licence) in <b>Automatic Electronics and Electrical Engineering</b>, specializing in <b>automated systems</b> and <b>industrial networks</b>.<br><br>
+- 🔭 I work on <b>embedded systems</b>, <b>PCB design</b> and <b>robotics</b><br>
+- 📚 I work with communication protocols: <b>I2C, SPI, UART, CAN</b><br>
+- ⚡ In my free time I [À compléter]
 </p>
 
----
+###
 
-## 💻 Programming Languages
+<h3 align="left">🛠 Languages and Tools</h3>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB"/>
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino"/>
-</p>
+<div align="left">
+  <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" height="40" alt="arduino logo"/>
+  <img width="12" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" height="40" alt="c logo"/>
+  <img width="12" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"/>
+  <img width="12" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" height="40" alt="java logo"/>
+  <img width="12" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" height="40" alt="linux logo"/>
+  <img width="12" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" height="40" alt="matlab logo"/>
+  <img width="12" />
+  <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" height="40" alt="opencv logo"/>
+  <img width="12" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" height="40" alt="qt logo"/>
+</div>
 
----
+###
 
-## 🌐 Communication Protocols
+<h3 align="left">🌐 Communication Protocols</h3>
 
-<p align="left">
+<div align="left">
   <img src="https://img.shields.io/badge/I2C-0A66C2?style=for-the-badge" alt="I2C"/>
   <img src="https://img.shields.io/badge/SPI-6A1B9A?style=for-the-badge" alt="SPI"/>
   <img src="https://img.shields.io/badge/UART-E34F26?style=for-the-badge" alt="UART"/>
   <img src="https://img.shields.io/badge/CAN%20Bus-2EA44F?style=for-the-badge" alt="CAN Bus"/>
-</p>
+</div>
 
----
+###
 
-## 🔌 PCB Design
+<h3 align="left">🔌 Embedded Systems, PCB Design & Robotics</h3>
 
-<p align="left">
+<div align="left">
+  <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32"/>
+  <img src="https://img.shields.io/badge/Embedded%20Systems-03234B?style=for-the-badge" alt="Embedded Systems"/>
   <img src="https://img.shields.io/badge/PCB%20Design-2EA44F?style=for-the-badge" alt="PCB Design"/>
-  <img src="https://img.shields.io/badge/Schematic%20Capture-0A66C2?style=for-the-badge" alt="Schematic Capture"/>
-  <img src="https://img.shields.io/badge/PCB%20Layout-E34F26?style=for-the-badge" alt="PCB Layout"/>
-</p>
+  <img src="https://img.shields.io/badge/Robotics-E34F26?style=for-the-badge" alt="Robotics"/>
+</div>
 
----
+###
 
-## Languages & Frameworks
+<h3 align="left">🔥 My Stats :</h3>
 
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.qt.io/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" alt="qt" width="40" height="40"/> </a> </p>
-
----
-
-<p align="center">⭐ <i>Thanks for visiting my profile!</i> ⭐</p>
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=WadiiGaied&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"/>
+</div>
